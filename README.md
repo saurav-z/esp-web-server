@@ -65,7 +65,7 @@ The project includes examples for both basic and advanced web server setups:
 
 Check out the video demo for both **Basic Web Server** and **Advanced Web Server** setups on YouTube:
 
-[![ESP32/ESP8266 Web Server Demo](https://img.youtube.com/vi/YOUR_VIDEO_LINK_HERE/maxresdefault.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_LINK_HERE)
+[![ESP32/ESP8266 Web Server Demo](https://img.youtube.com/vi/IScL7oeLBf8/maxresdefault.jpg)](https://www.youtube.com/watch?v=IScL7oeLBf8)
 
 ---
 
